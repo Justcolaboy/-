@@ -1,0 +1,300 @@
+{
+  "model_det": "PP-OCRv6_small_det",
+  "model_rec": "PP-OCRv6_small_rec",
+  "device": "cpu",
+  "heights": [
+    48,
+    64
+  ],
+  "accept_threshold": 0.9,
+  "manifest_sha256": "47e4da84690ab24d9b1adfb27eed1ecadc5fd2122687608cfb5118d33250f251",
+  "packages": {
+    "paddleocr": "3.7.0",
+    "paddlepaddle": "3.2.2",
+    "paddlex": "3.7.2",
+    "numpy": "2.3.5"
+  },
+  "timings": [
+    {
+      "id": "whiteboard-01",
+      "height": 48,
+      "det_decode_crop_ms": 1677.886800000124,
+      "rec_ms": 523.5594000000674,
+      "lines": 8
+    },
+    {
+      "id": "whiteboard-01",
+      "height": 64,
+      "det_decode_crop_ms": 1677.886800000124,
+      "rec_ms": 436.91119999994044,
+      "lines": 8
+    },
+    {
+      "id": "whiteboard-02",
+      "height": 48,
+      "det_decode_crop_ms": 1725.6675999997242,
+      "rec_ms": 265.0826999997662,
+      "lines": 5
+    },
+    {
+      "id": "whiteboard-02",
+      "height": 64,
+      "det_decode_crop_ms": 1725.6675999997242,
+      "rec_ms": 298.5646000001907,
+      "lines": 5
+    },
+    {
+      "id": "whiteboard-03",
+      "height": 48,
+      "det_decode_crop_ms": 1719.582199999877,
+      "rec_ms": 425.22809999991296,
+      "lines": 7
+    },
+    {
+      "id": "whiteboard-03",
+      "height": 64,
+      "det_decode_crop_ms": 1719.582199999877,
+      "rec_ms": 501.92839999999705,
+      "lines": 7
+    },
+    {
+      "id": "whiteboard-04",
+      "height": 48,
+      "det_decode_crop_ms": 1599.534500000118,
+      "rec_ms": 348.05069999993066,
+      "lines": 7
+    },
+    {
+      "id": "whiteboard-04",
+      "height": 64,
+      "det_decode_crop_ms": 1599.534500000118,
+      "rec_ms": 404.44590000015523,
+      "lines": 7
+    },
+    {
+      "id": "whiteboard-05",
+      "height": 48,
+      "det_decode_crop_ms": 1635.2934999999889,
+      "rec_ms": 407.3080999996819,
+      "lines": 7
+    },
+    {
+      "id": "whiteboard-05",
+      "height": 64,
+      "det_decode_crop_ms": 1635.2934999999889,
+      "rec_ms": 519.5824000002176,
+      "lines": 7
+    },
+    {
+      "id": "whiteboard-06",
+      "height": 48,
+      "det_decode_crop_ms": 1638.4725000002618,
+      "rec_ms": 418.92639999969106,
+      "lines": 8
+    },
+    {
+      "id": "whiteboard-06",
+      "height": 64,
+      "det_decode_crop_ms": 1638.4725000002618,
+      "rec_ms": 405.8031999998093,
+      "lines": 8
+    },
+    {
+      "id": "whiteboard-07",
+      "height": 48,
+      "det_decode_crop_ms": 1586.1339999996744,
+      "rec_ms": 434.7131999998055,
+      "lines": 10
+    },
+    {
+      "id": "whiteboard-07",
+      "height": 64,
+      "det_decode_crop_ms": 1586.1339999996744,
+      "rec_ms": 569.0875000000233,
+      "lines": 10
+    },
+    {
+      "id": "whiteboard-08",
+      "height": 48,
+      "det_decode_crop_ms": 1653.063800000382,
+      "rec_ms": 229.31919999973616,
+      "lines": 5
+    },
+    {
+      "id": "whiteboard-08",
+      "height": 64,
+      "det_decode_crop_ms": 1653.063800000382,
+      "rec_ms": 275.2676000000065,
+      "lines": 5
+    },
+    {
+      "id": "whiteboard-09",
+      "height": 48,
+      "det_decode_crop_ms": 1623.235200000181,
+      "rec_ms": 341.7528999998467,
+      "lines": 8
+    },
+    {
+      "id": "whiteboard-09",
+      "height": 64,
+      "det_decode_crop_ms": 1623.235200000181,
+      "rec_ms": 449.46059999983845,
+      "lines": 8
+    },
+    {
+      "id": "whiteboard-10",
+      "height": 48,
+      "det_decode_crop_ms": 1657.1371,
+      "rec_ms": 230.18890000003012,
+      "lines": 5
+    },
+    {
+      "id": "whiteboard-10",
+      "height": 64,
+      "det_decode_crop_ms": 1657.1371,
+      "rec_ms": 265.6819999997424,
+      "lines": 5
+    },
+    {
+      "id": "whiteboard-11",
+      "height": 48,
+      "det_decode_crop_ms": 1643.6968000002707,
+      "rec_ms": 650.3540999997313,
+      "lines": 14
+    },
+    {
+      "id": "whiteboard-11",
+      "height": 64,
+      "det_decode_crop_ms": 1643.6968000002707,
+      "rec_ms": 741.1971999999878,
+      "lines": 14
+    },
+    {
+      "id": "whiteboard-12",
+      "height": 48,
+      "det_decode_crop_ms": 1705.4148000001987,
+      "rec_ms": 340.54379999997764,
+      "lines": 8
+    },
+    {
+      "id": "whiteboard-12",
+      "height": 64,
+      "det_decode_crop_ms": 1705.4148000001987,
+      "rec_ms": 425.65109999986817,
+      "lines": 8
+    },
+    {
+      "id": "whiteboard-13",
+      "height": 48,
+      "det_decode_crop_ms": 2150.340799999867,
+      "rec_ms": 727.1815999997671,
+      "lines": 15
+    },
+    {
+      "id": "whiteboard-13",
+      "height": 64,
+      "det_decode_crop_ms": 2150.340799999867,
+      "rec_ms": 719.3207999998776,
+      "lines": 15
+    },
+    {
+      "id": "whiteboard-14",
+      "height": 48,
+      "det_decode_crop_ms": 1595.3913999996985,
+      "rec_ms": 941.3279999998849,
+      "lines": 23
+    },
+    {
+      "id": "whiteboard-14",
+      "height": 64,
+      "det_decode_crop_ms": 1595.3913999996985,
+      "rec_ms": 1186.791600000106,
+      "lines": 23
+    },
+    {
+      "id": "whiteboard-15",
+      "height": 48,
+      "det_decode_crop_ms": 1634.548800000175,
+      "rec_ms": 610.8828999999787,
+      "lines": 14
+    },
+    {
+      "id": "whiteboard-15",
+      "height": 64,
+      "det_decode_crop_ms": 1634.548800000175,
+      "rec_ms": 747.1451000001252,
+      "lines": 14
+    },
+    {
+      "id": "whiteboard-16",
+      "height": 48,
+      "det_decode_crop_ms": 1452.1007999996982,
+      "rec_ms": 488.03289999978006,
+      "lines": 11
+    },
+    {
+      "id": "whiteboard-16",
+      "height": 64,
+      "det_decode_crop_ms": 1452.1007999996982,
+      "rec_ms": 658.1579999997302,
+      "lines": 11
+    },
+    {
+      "id": "whiteboard-17",
+      "height": 48,
+      "det_decode_crop_ms": 1883.98559999996,
+      "rec_ms": 391.29670000011174,
+      "lines": 7
+    },
+    {
+      "id": "whiteboard-17",
+      "height": 64,
+      "det_decode_crop_ms": 1883.98559999996,
+      "rec_ms": 437.37419999979466,
+      "lines": 7
+    },
+    {
+      "id": "whiteboard-18",
+      "height": 48,
+      "det_decode_crop_ms": 1737.2251000001597,
+      "rec_ms": 777.802900000097,
+      "lines": 17
+    },
+    {
+      "id": "whiteboard-18",
+      "height": 64,
+      "det_decode_crop_ms": 1737.2251000001597,
+      "rec_ms": 803.8172999999915,
+      "lines": 17
+    },
+    {
+      "id": "whiteboard-19",
+      "height": 48,
+      "det_decode_crop_ms": 1303.3497000001262,
+      "rec_ms": 317.09600000021965,
+      "lines": 9
+    },
+    {
+      "id": "whiteboard-19",
+      "height": 64,
+      "det_decode_crop_ms": 1303.3497000001262,
+      "rec_ms": 438.45210000017687,
+      "lines": 9
+    },
+    {
+      "id": "whiteboard-20",
+      "height": 48,
+      "det_decode_crop_ms": 1481.2031999999817,
+      "rec_ms": 1228.0154000000039,
+      "lines": 31
+    },
+    {
+      "id": "whiteboard-20",
+      "height": 64,
+      "det_decode_crop_ms": 1481.2031999999817,
+      "rec_ms": 1610.476700000163,
+      "lines": 31
+    }
+  ],
+  "timing_note": "Warmup excluded. Shared detection includes decode, crop and detection. rec_ms includes recognition, conversion and JSON write; not pure model latency."
+}

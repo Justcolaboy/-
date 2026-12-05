@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.1",
+  "status": "error",
+  "image": {
+    "id": "empty",
+    "path": "empty.png",
+    "width": 640,
+    "height": 360,
+    "orientation": "upright"
+  },
+  "blocks": [],
+  "error": {
+    "code": "NO_TEXT",
+    "message": "Empty protocol fixture",
+    "retryable": true
+  }
+}

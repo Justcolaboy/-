@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1",
+  "status": "ok",
+  "image": {
+    "id": "unicode",
+    "path": "unicode.png",
+    "width": 640,
+    "height": 360,
+    "orientation": "upright"
+  },
+  "blocks": [
+    {
+      "id": "line-001",
+      "type": "text",
+      "polygon": [
+        [
+          50,
+          67
+        ],
+        [
+          253,
+          67
+        ],
+        [
+          253,
+          97
+        ],
+        [
+          50,
+          97
+        ]
+      ],
+      "text": "板书：x + y = 2",
+      "confidence": 0.62,
+      "review_state": "pending",
+      "order": 0
+    }
+  ],
+  "error": null
+}

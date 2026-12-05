@@ -1,0 +1,93 @@
+{
+  "repo": "danielrosehill/Whiteboard-OCR-Few-Shot-Learning",
+  "commit": "c0e3455f7ea616894eabb24cd998f2a4173830a1",
+  "license": "CC-BY-4.0 (hf-dataset README)",
+  "images": 21,
+  "limitation": "Single author, English, page transcription only; no line boxes. Not Chinese G1 evidence.",
+  "files": [
+    {
+      "file": "01.webp",
+      "sha256": "0f6a3997bb7652926dfd3df55b315bf961007712090bdb8ce77f81205f202830"
+    },
+    {
+      "file": "02.webp",
+      "sha256": "1a6f575e0f443a19eb7648958212e871d754ce679862eae86dfd09d46c09bcb7"
+    },
+    {
+      "file": "03.webp",
+      "sha256": "37680112d68ebc02ea2005922a7ea0bf171a049a85b7566624e4bdc27a4a8e6a"
+    },
+    {
+      "file": "04.webp",
+      "sha256": "0ed9f11bbac9eef262c568717d27577bb40971314b719372e55d3123902ab61b"
+    },
+    {
+      "file": "05.webp",
+      "sha256": "ed30609e33e2e96f6a52cc6dfa59121f3db2a5e1834b8bb49648680bdff38eb1"
+    },
+    {
+      "file": "06.webp",
+      "sha256": "4674fe41f731f2165695d1ba57358689882016d8336e3057f0acb5a99c4c6725"
+    },
+    {
+      "file": "07.webp",
+      "sha256": "6ee7e72820d02d6a373d0671d898bfded1c13ba5ca30e42ec65b3fca0cd5c8d5"
+    },
+    {
+      "file": "08.webp",
+      "sha256": "4cdca8f6e8fdb238859364570b27ca93f79fcc2cb25aa21d5b59de4f95685c25"
+    },
+    {
+      "file": "09.webp",
+      "sha256": "e485fcd88555d39acaaf448cc1ad4822acc1fb320e2d1f24f0ffd95d0781b4c0"
+    },
+    {
+      "file": "10.webp",
+      "sha256": "7c4465f0dcfb47fbed5c57e428f78f91e27072445f4a61584bea5bcb2a902e1e"
+    },
+    {
+      "file": "11.webp",
+      "sha256": "88fb899cfcb3323e99092e7471ce78ed6a0f5571282d8737c44f802bba7e1cfb"
+    },
+    {
+      "file": "12.webp",
+      "sha256": "f438f568e44f47ba1fde97b553ba71b3c03ec859fca9a47ee23593367cdf4f23"
+    },
+    {
+      "file": "13.webp",
+      "sha256": "49a67c91194ef12ca22beff20ea3b1a99ea907478004ea804a5881b6f55ffae0"
+    },
+    {
+      "file": "14.webp",
+      "sha256": "932300f6c4206991bd87e2c46634ef284d1d6bc14bb662d677012bf4ff972d5f"
+    },
+    {
+      "file": "15.webp",
+      "sha256": "c04d4ecc59c07b77bdf0fd46cba89b5a6bb371fb19229390b28963a1437a41da"
+    },
+    {
+      "file": "16.webp",
+      "sha256": "ef800427075a338351a22187b3525183fed696de1b90b91333ad645d02aa0f6b"
+    },
+    {
+      "file": "17.webp",
+      "sha256": "0a75cb5a99f8ce08b6e5096e23dfc6f4eda2ed6cddd058ef03a5c454885b5ccd"
+    },
+    {
+      "file": "18.webp",
+      "sha256": "159428af919c8898f3648adfc8c14eedacffc18495fa218ca1719784434b0c6d"
+    },
+    {
+      "file": "19.webp",
+      "sha256": "d00f6a79fc3035e6e345e2b49fb7bcd740ae54ce2e575ff9d32da9951631086e"
+    },
+    {
+      "file": "20.webp",
+      "sha256": "7cfe5406babc777376667d3020a6b9284f4d9532a2c123ee1eb903ce6e030233"
+    },
+    {
+      "file": "21.webp",
+      "sha256": "0a4f8c95714b668e447da86543b258be4ec29491a308983b20c7bee140691b22"
+    }
+  ]
+}

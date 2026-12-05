@@ -1,0 +1,107 @@
+{
+  "mode": "official PaddleOCR default preprocessing; explicit small det/rec; optional orientation/unwarping disabled",
+  "rec_input": "Official model configuration: height48 with dynamic width; not fixed320 reference experiment",
+  "timings": [
+    {
+      "id": "whiteboard-01",
+      "pipeline_ms": 26276.2187000003,
+      "lines": 14
+    },
+    {
+      "id": "whiteboard-02",
+      "pipeline_ms": 22824.34540000031,
+      "lines": 9
+    },
+    {
+      "id": "whiteboard-03",
+      "pipeline_ms": 22597.85839999995,
+      "lines": 9
+    },
+    {
+      "id": "whiteboard-04",
+      "pipeline_ms": 22403.935600000295,
+      "lines": 8
+    },
+    {
+      "id": "whiteboard-05",
+      "pipeline_ms": 22863.913700000012,
+      "lines": 12
+    },
+    {
+      "id": "whiteboard-06",
+      "pipeline_ms": 22157.490399999915,
+      "lines": 9
+    },
+    {
+      "id": "whiteboard-07",
+      "pipeline_ms": 22677.146800000173,
+      "lines": 11
+    },
+    {
+      "id": "whiteboard-08",
+      "pipeline_ms": 21893.135000000257,
+      "lines": 8
+    },
+    {
+      "id": "whiteboard-09",
+      "pipeline_ms": 21740.5004000002,
+      "lines": 14
+    },
+    {
+      "id": "whiteboard-10",
+      "pipeline_ms": 22786.642200000188,
+      "lines": 16
+    },
+    {
+      "id": "whiteboard-11",
+      "pipeline_ms": 23029.520500000217,
+      "lines": 19
+    },
+    {
+      "id": "whiteboard-12",
+      "pipeline_ms": 23125.877800000126,
+      "lines": 17
+    },
+    {
+      "id": "whiteboard-13",
+      "pipeline_ms": 24035.732499999995,
+      "lines": 18
+    },
+    {
+      "id": "whiteboard-14",
+      "pipeline_ms": 25261.858000000302,
+      "lines": 19
+    },
+    {
+      "id": "whiteboard-15",
+      "pipeline_ms": 24574.009599999954,
+      "lines": 9
+    },
+    {
+      "id": "whiteboard-16",
+      "pipeline_ms": 24421.52249999981,
+      "lines": 11
+    },
+    {
+      "id": "whiteboard-17",
+      "pipeline_ms": 23313.894899999923,
+      "lines": 11
+    },
+    {
+      "id": "whiteboard-18",
+      "pipeline_ms": 23694.838699999764,
+      "lines": 21
+    },
+    {
+      "id": "whiteboard-19",
+      "pipeline_ms": 23151.17139999984,
+      "lines": 13
+    },
+    {
+      "id": "whiteboard-20",
+      "pipeline_ms": 25527.82900000011,
+      "lines": 28
+    }
+  ],
+  "timing_scope": "First sample includes warmup. Host reference only; no phone performance claims."
+}

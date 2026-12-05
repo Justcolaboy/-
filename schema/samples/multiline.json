@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.1",
+  "status": "ok",
+  "image": {
+    "id": "multiline",
+    "path": "multiline.png",
+    "width": 640,
+    "height": 360,
+    "orientation": "upright"
+  },
+  "blocks": [
+    {
+      "id": "line-001",
+      "type": "text",
+      "polygon": [
+        [
+          50,
+          68
+        ],
+        [
+          161,
+          68
+        ],
+        [
+          161,
+          90
+        ],
+        [
+          50,
+          90
+        ]
+      ],
+      "text": "First line",
+      "confidence": 0.91,
+      "review_state": "accepted",
+      "order": 0
+    },
+    {
+      "id": "line-002",
+      "type": "text",
+      "polygon": [
+        [
+          50,
+          158
+        ],
+        [
+          204,
+          158
+        ],
+        [
+          204,
+          180
+        ],
+        [
+          50,
+          180
+        ]
+      ],
+      "text": "Second line",
+      "confidence": 0.7,
+      "review_state": "pending",
+      "order": 1
+    }
+  ],
+  "error": null
+}

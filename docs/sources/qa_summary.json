@@ -1,0 +1,11 @@
+{
+  "real_result_json": 100,
+  "sdk_raw_json": 140,
+  "b_handoff_images": 20,
+  "b_handoff_result_json": 60,
+  "failure_overlays": 8,
+  "unit_tests_passed": 16,
+  "zip_crc": "pass",
+  "duplicate_zip_entries": false,
+  "scope": "Automated engineering checks only; not G1 human-label or schema-freeze acceptance."
+}

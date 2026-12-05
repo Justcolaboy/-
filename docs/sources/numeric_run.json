@@ -1,0 +1,300 @@
+{
+  "model_det": "PP-OCRv6_small_det",
+  "model_rec": "PP-OCRv6_small_rec",
+  "device": "cpu",
+  "heights": [
+    48,
+    64
+  ],
+  "accept_threshold": 0.9,
+  "manifest_sha256": "3643c9bc8df3173e4fb8220a5ecad1e58528c0abe2c0e3487c9121dd28198712",
+  "packages": {
+    "paddleocr": "3.7.0",
+    "paddlepaddle": "3.2.2",
+    "paddlex": "3.7.2",
+    "numpy": "2.3.5"
+  },
+  "timings": [
+    {
+      "id": "zhnum-0001",
+      "height": 48,
+      "det_decode_crop_ms": 1958.467599999949,
+      "rec_ms": 257.25699999975404,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0001",
+      "height": 64,
+      "det_decode_crop_ms": 1958.467599999949,
+      "rec_ms": 189.89849999979924,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0002",
+      "height": 48,
+      "det_decode_crop_ms": 2339.897800000017,
+      "rec_ms": 140.51470000003974,
+      "lines": 2
+    },
+    {
+      "id": "zhnum-0002",
+      "height": 64,
+      "det_decode_crop_ms": 2339.897800000017,
+      "rec_ms": 118.14150000009249,
+      "lines": 2
+    },
+    {
+      "id": "zhnum-0003",
+      "height": 48,
+      "det_decode_crop_ms": 1706.146600000011,
+      "rec_ms": 244.04510000022128,
+      "lines": 5
+    },
+    {
+      "id": "zhnum-0003",
+      "height": 64,
+      "det_decode_crop_ms": 1706.146600000011,
+      "rec_ms": 281.2968000002911,
+      "lines": 5
+    },
+    {
+      "id": "zhnum-0004",
+      "height": 48,
+      "det_decode_crop_ms": 1687.461500000154,
+      "rec_ms": 278.86239999997997,
+      "lines": 5
+    },
+    {
+      "id": "zhnum-0004",
+      "height": 64,
+      "det_decode_crop_ms": 1687.461500000154,
+      "rec_ms": 322.53979999995863,
+      "lines": 5
+    },
+    {
+      "id": "zhnum-0005",
+      "height": 48,
+      "det_decode_crop_ms": 1785.4260000003705,
+      "rec_ms": 267.2453999998652,
+      "lines": 5
+    },
+    {
+      "id": "zhnum-0005",
+      "height": 64,
+      "det_decode_crop_ms": 1785.4260000003705,
+      "rec_ms": 267.37580000008165,
+      "lines": 5
+    },
+    {
+      "id": "zhnum-0006",
+      "height": 48,
+      "det_decode_crop_ms": 1738.5518999999476,
+      "rec_ms": 167.99499999979162,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0006",
+      "height": 64,
+      "det_decode_crop_ms": 1738.5518999999476,
+      "rec_ms": 224.72330000027796,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0007",
+      "height": 48,
+      "det_decode_crop_ms": 1816.447000000153,
+      "rec_ms": 218.29640000032668,
+      "lines": 4
+    },
+    {
+      "id": "zhnum-0007",
+      "height": 64,
+      "det_decode_crop_ms": 1816.447000000153,
+      "rec_ms": 249.0895000000819,
+      "lines": 4
+    },
+    {
+      "id": "zhnum-0008",
+      "height": 48,
+      "det_decode_crop_ms": 1746.6429000000971,
+      "rec_ms": 357.76910000004136,
+      "lines": 6
+    },
+    {
+      "id": "zhnum-0008",
+      "height": 64,
+      "det_decode_crop_ms": 1746.6429000000971,
+      "rec_ms": 319.71359999988636,
+      "lines": 6
+    },
+    {
+      "id": "zhnum-0009",
+      "height": 48,
+      "det_decode_crop_ms": 1769.1338999998152,
+      "rec_ms": 15.019500000107655,
+      "lines": 0
+    },
+    {
+      "id": "zhnum-0009",
+      "height": 64,
+      "det_decode_crop_ms": 1769.1338999998152,
+      "rec_ms": 16.035800000281597,
+      "lines": 0
+    },
+    {
+      "id": "zhnum-0010",
+      "height": 48,
+      "det_decode_crop_ms": 1736.6196000002674,
+      "rec_ms": 140.14050000014322,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0010",
+      "height": 64,
+      "det_decode_crop_ms": 1736.6196000002674,
+      "rec_ms": 190.24510000008377,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0011",
+      "height": 48,
+      "det_decode_crop_ms": 1703.8453000000118,
+      "rec_ms": 104.7177999998894,
+      "lines": 2
+    },
+    {
+      "id": "zhnum-0011",
+      "height": 64,
+      "det_decode_crop_ms": 1703.8453000000118,
+      "rec_ms": 104.46580000007089,
+      "lines": 2
+    },
+    {
+      "id": "zhnum-0012",
+      "height": 48,
+      "det_decode_crop_ms": 1711.9003000002522,
+      "rec_ms": 198.78269999981057,
+      "lines": 4
+    },
+    {
+      "id": "zhnum-0012",
+      "height": 64,
+      "det_decode_crop_ms": 1711.9003000002522,
+      "rec_ms": 247.43890000036117,
+      "lines": 4
+    },
+    {
+      "id": "zhnum-0013",
+      "height": 48,
+      "det_decode_crop_ms": 1731.7000000002736,
+      "rec_ms": 50.7327999998779,
+      "lines": 1
+    },
+    {
+      "id": "zhnum-0013",
+      "height": 64,
+      "det_decode_crop_ms": 1731.7000000002736,
+      "rec_ms": 59.528600000248844,
+      "lines": 1
+    },
+    {
+      "id": "zhnum-0014",
+      "height": 48,
+      "det_decode_crop_ms": 1696.7338999997992,
+      "rec_ms": 147.47929999975895,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0014",
+      "height": 64,
+      "det_decode_crop_ms": 1696.7338999997992,
+      "rec_ms": 191.9052999996893,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0015",
+      "height": 48,
+      "det_decode_crop_ms": 1722.533800000292,
+      "rec_ms": 100.93900000038047,
+      "lines": 2
+    },
+    {
+      "id": "zhnum-0015",
+      "height": 64,
+      "det_decode_crop_ms": 1722.533800000292,
+      "rec_ms": 111.86399999996866,
+      "lines": 2
+    },
+    {
+      "id": "zhnum-0016",
+      "height": 48,
+      "det_decode_crop_ms": 1751.3824000002387,
+      "rec_ms": 63.22959999988598,
+      "lines": 1
+    },
+    {
+      "id": "zhnum-0016",
+      "height": 64,
+      "det_decode_crop_ms": 1751.3824000002387,
+      "rec_ms": 63.9458000000559,
+      "lines": 1
+    },
+    {
+      "id": "zhnum-0017",
+      "height": 48,
+      "det_decode_crop_ms": 1784.7579999997834,
+      "rec_ms": 157.56680000004053,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0017",
+      "height": 64,
+      "det_decode_crop_ms": 1784.7579999997834,
+      "rec_ms": 182.58239999977377,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0018",
+      "height": 48,
+      "det_decode_crop_ms": 1718.212499999936,
+      "rec_ms": 152.72500000037326,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0018",
+      "height": 64,
+      "det_decode_crop_ms": 1718.212499999936,
+      "rec_ms": 178.7506000000576,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0019",
+      "height": 48,
+      "det_decode_crop_ms": 2040.2260000000751,
+      "rec_ms": 177.85349999985556,
+      "lines": 4
+    },
+    {
+      "id": "zhnum-0019",
+      "height": 64,
+      "det_decode_crop_ms": 2040.2260000000751,
+      "rec_ms": 216.25059999996665,
+      "lines": 4
+    },
+    {
+      "id": "zhnum-0020",
+      "height": 48,
+      "det_decode_crop_ms": 1735.2154999998675,
+      "rec_ms": 158.69339999972,
+      "lines": 3
+    },
+    {
+      "id": "zhnum-0020",
+      "height": 64,
+      "det_decode_crop_ms": 1735.2154999998675,
+      "rec_ms": 182.44720000029702,
+      "lines": 3
+    }
+  ],
+  "timing_note": "Warmup excluded. Shared detection includes decode, crop and detection. rec_ms includes recognition, conversion and JSON write; not pure model latency."
+}

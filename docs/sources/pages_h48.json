@@ -1,0 +1,260 @@
+{
+  "images": 20,
+  "chars": 4031,
+  "edits": 2530,
+  "page_cer": 0.6276358223765814,
+  "per_image": [
+    {
+      "id": "whiteboard-01",
+      "chars": 189,
+      "edits": 77,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "prose"
+      ]
+    },
+    {
+      "id": "whiteboard-02",
+      "chars": 173,
+      "edits": 148,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "list"
+      ]
+    },
+    {
+      "id": "whiteboard-03",
+      "chars": 254,
+      "edits": 208,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "list"
+      ]
+    },
+    {
+      "id": "whiteboard-04",
+      "chars": 254,
+      "edits": 211,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "list"
+      ]
+    },
+    {
+      "id": "whiteboard-05",
+      "chars": 220,
+      "edits": 145,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "list"
+      ]
+    },
+    {
+      "id": "whiteboard-06",
+      "chars": 90,
+      "edits": 48,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "diagram"
+      ]
+    },
+    {
+      "id": "whiteboard-07",
+      "chars": 128,
+      "edits": 59,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "table"
+      ]
+    },
+    {
+      "id": "whiteboard-08",
+      "chars": 149,
+      "edits": 83,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "flowchart"
+      ]
+    },
+    {
+      "id": "whiteboard-09",
+      "chars": 249,
+      "edits": 143,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "list"
+      ]
+    },
+    {
+      "id": "whiteboard-10",
+      "chars": 131,
+      "edits": 34,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "list"
+      ]
+    },
+    {
+      "id": "whiteboard-11",
+      "chars": 369,
+      "edits": 259,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "diagram"
+      ]
+    },
+    {
+      "id": "whiteboard-12",
+      "chars": 209,
+      "edits": 133,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "diagram"
+      ]
+    },
+    {
+      "id": "whiteboard-13",
+      "chars": 357,
+      "edits": 205,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "diagram"
+      ]
+    },
+    {
+      "id": "whiteboard-14",
+      "chars": 205,
+      "edits": 132,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "diagram"
+      ]
+    },
+    {
+      "id": "whiteboard-15",
+      "chars": 91,
+      "edits": 50,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "diagram"
+      ]
+    },
+    {
+      "id": "whiteboard-16",
+      "chars": 102,
+      "edits": 57,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "diagram"
+      ]
+    },
+    {
+      "id": "whiteboard-17",
+      "chars": 101,
+      "edits": 60,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "prose"
+      ]
+    },
+    {
+      "id": "whiteboard-18",
+      "chars": 178,
+      "edits": 118,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "table"
+      ]
+    },
+    {
+      "id": "whiteboard-19",
+      "chars": 224,
+      "edits": 150,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "mixed"
+      ]
+    },
+    {
+      "id": "whiteboard-20",
+      "chars": 358,
+      "edits": 210,
+      "scenes": [
+        "whiteboard",
+        "english",
+        "diagram"
+      ]
+    }
+  ],
+  "by_scene": {
+    "diagram": {
+      "images": 8,
+      "chars": 1781,
+      "edits": 1094,
+      "page_cer": 0.6142616507580011
+    },
+    "english": {
+      "images": 20,
+      "chars": 4031,
+      "edits": 2530,
+      "page_cer": 0.6276358223765814
+    },
+    "flowchart": {
+      "images": 1,
+      "chars": 149,
+      "edits": 83,
+      "page_cer": 0.5570469798657718
+    },
+    "list": {
+      "images": 6,
+      "chars": 1281,
+      "edits": 889,
+      "page_cer": 0.6939890710382514
+    },
+    "mixed": {
+      "images": 1,
+      "chars": 224,
+      "edits": 150,
+      "page_cer": 0.6696428571428571
+    },
+    "prose": {
+      "images": 2,
+      "chars": 290,
+      "edits": 137,
+      "page_cer": 0.4724137931034483
+    },
+    "table": {
+      "images": 2,
+      "chars": 306,
+      "edits": 177,
+      "page_cer": 0.5784313725490197
+    },
+    "whiteboard": {
+      "images": 20,
+      "chars": 4031,
+      "edits": 2530,
+      "page_cer": 0.6276358223765814
+    }
+  },
+  "normalization": "NFC; all whitespace runs collapsed to one ASCII space; case/punctuation retained",
+  "scope": "Page reading-order CER on author transcriptions. No spatial matching, no detection F1; not comparable to character/line CER."
+}

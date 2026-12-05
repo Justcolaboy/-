@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1",
+  "status": "ok",
+  "image": {
+    "id": "single",
+    "path": "single.png",
+    "width": 640,
+    "height": 360,
+    "orientation": "upright"
+  },
+  "blocks": [
+    {
+      "id": "line-001",
+      "type": "text",
+      "polygon": [
+        [
+          50,
+          68
+        ],
+        [
+          199,
+          68
+        ],
+        [
+          199,
+          90
+        ],
+        [
+          50,
+          90
+        ]
+      ],
+      "text": "Board note",
+      "confidence": 0.98,
+      "review_state": "accepted",
+      "order": 0
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1",
+  "status": "ok",
+  "image": {
+    "id": "tilted",
+    "path": "tilted.png",
+    "width": 640,
+    "height": 360,
+    "orientation": "upright"
+  },
+  "blocks": [
+    {
+      "id": "line-001",
+      "type": "text",
+      "polygon": [
+        [
+          50,
+          72.0
+        ],
+        [
+          180,
+          82.4
+        ],
+        [
+          180,
+          109.4
+        ],
+        [
+          50,
+          99.0
+        ]
+      ],
+      "text": "f(x) = x^2",
+      "confidence": 0.81,
+      "review_state": "pending",
+      "order": 0
+    }
+  ],
+  "error": null
+}
