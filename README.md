@@ -4,7 +4,7 @@
 
 范围：官方 PP-OCRv6 small 基线、48/64 高度对比、评测、标注流程及给 B 的协议交接。现有 APK 不修改。
 
-先读 [截图逐项核对](docs/W1_checklist.md)、[本周状态](docs/status.md) 和 [实测报告](docs/baseline_report.md)。公开数据包括中文数字黑板和完整英文白板，尚不足以验收完整中文课堂文本。schema 是待双方确认稿。
+先读 [截图逐项核对](docs/W1_checklist.md)、[本周状态](docs/status.md) 和 [实测报告](docs/baseline_report.md)。公开数据包括中文数字黑板和完整英文白板，尚不足以验收完整中文课堂文本。A/B 传输接口 v0.1 已冻结，见 [接口约定](docs/interface.md)。
 
 已有数据和预测时，一键重建CSV、Markdown、分场景统计、失败样例与交接包：
 
@@ -71,7 +71,7 @@ $env:PYTHONIOENCODING = 'utf-8'
 .\.venv\Scripts\python.exe -m boardocr validate schema/samples/result_v0.1.json
 ```
 
-schema/ 下的根文件是协议定义，samples/ 下的是可直接读入的实例和图片。五组是 mock 夹具。真实模型输出在 outputs/baseline/h48 与 h64，需人工审核后选为 golden。接口说明见 docs/interface.md，模型前后处理与实际文件指纹见 docs/model_io.md。
+schema/ 下的根文件是协议定义，samples/ 下的是可直接读入的实例和图片，包括成功与 NO_TEXT 样例。五组是 mock 夹具。交接包里的 golden/ 是实际输出回归快照，人工准确性与原始张量对齐另行验收。接口说明见 docs/interface.md，模型前后处理与实际文件指纹见 docs/model_io.md。
 
 数据来源固定在 docs/sources/。下载的图片、标注和权重均不提交 Git；数据使用为 CC BY-NC 4.0，仅非商业并保留署名。推理依赖与模型许可需随实际分发包保留上游文件。
 

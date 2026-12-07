@@ -1,6 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Board OCR result v0.1 (A proposal; B confirmation pending)",
+  "title": "Board OCR result v0.1",
+  "description": "Shared A/B transport contract, frozen 2026-12-07.",
   "type": "object", "additionalProperties": false,
   "required": ["schema_version", "status", "image", "blocks", "error"],
   "properties": {
@@ -31,7 +32,8 @@
         "id": {"type": "string", "minLength": 1}, "type": {"const": "text"},
         "polygon": {"$ref": "#/$defs/polygon"}, "text": {"type": "string"},
         "confidence": {"type": "number", "minimum": 0, "maximum": 1},
-        "review_state": {"enum": ["pending", "accepted"]}, "order": {"type": "integer", "minimum": 0}
+        "review_state": {"enum": ["pending", "accepted"]},
+        "order": {"type": "integer", "minimum": 0, "description": "Reading order, consecutive and zero-based within the result."}
       }
     },
     "error": {

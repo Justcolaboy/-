@@ -17,10 +17,10 @@
 | PPOCRLabel预标流程 | tools/annotation.py 导出/回导/质检 | 脚本可用；GUI未验证 |
 | 培训2名标注员、50张试标 | 已提供规范/培训提纲/工具 | 待真人执行，无有效双标数据 |
 | 50张试标、抽10%双标边界一致率≥85% | agreement工具可统计 | 未验收，不报虚构数值 |
-| result_v0.1.json | schema/result_v0.1.json、samples/与20真实样例 | A草案可接入，待B确认冻结 |
-| 8条接口契约 | docs/interface.md | 已提供，待双方确认 |
+| result_v0.1.json | schema/result_v0.1.json、samples/与20真实样例 | 2026-12-07 已冻结 |
+| A/B 接口契约 | [接口约定](interface.md) | 已统一字段、坐标、核对状态和错误处理 |
 | 20张供B做mock的真实输出 | 交接ZIP的real_samples20/，各含输入/48/64/作者转写 | 已打包 |
 | 80–120张数据池 | 下载100张中文数字及21张英文白板，共121张 | 已下载；另缺自有完整课堂数据 |
 | repo、issue、周报、看板 | 本地Git已初始化、.github/、docs/weekly_template.md、project_board.md | 本地文件已建；未发布外部仓库 |
 
-G1仍未通过：不能把代理标注当课堂行真值、把模型预标当独立双标、把A草案当双方冻结，也不能用已打包的英文样例证明中文课堂达标。
+G1 仍未通过，完整中文课堂行级真值、人工试标与独立双标仍待验收。

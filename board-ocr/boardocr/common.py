@@ -30,9 +30,12 @@ def validate(result):
     import jsonschema
     from shapely.geometry import Polygon
     jsonschema.validate(result, load(ROOT / 'schema/result_v0.1.json'))
+    blocks = result['blocks']
+    if sorted(block['order'] for block in blocks) != list(range(len(blocks))):
+        raise ValueError('Reading order must be consecutive and zero-based')
     ids = set()
     image = result['image']
-    for block in result['blocks']:
+    for block in blocks:
         if block['id'] in ids:
             raise ValueError('Duplicate block id')
         ids.add(block['id'])

@@ -24,6 +24,13 @@ class WorkflowTest(unittest.TestCase):
         result=load(ROOT/'schema/samples/single.json')
         result['blocks'][0]['polygon'][0][0]=9999
         with self.assertRaises(ValueError):validate(result)
+    def test_reading_order_requires_consecutive_zero_based_values(self):
+        result = load(ROOT / 'schema/samples/multiline.json')
+        result['blocks'].reverse()
+        validate(result)
+        result['blocks'][0]['order'] = result['blocks'][1]['order']
+        with self.assertRaisesRegex(ValueError, 'Reading order'):
+            validate(result)
     def test_error_is_not_valid_success(self):
         import jsonschema
         result=load(ROOT/'schema/samples/empty.json'); result['status']='ok'
