@@ -1,5 +1,11 @@
 # 板书 OCR · A 的 W1 工作包
 
+## 2026-12-18 · A 侧交付
+
+[模型下载、桌面复现和验证报告](deliverables/onnx/README.md) · [板书关系算法与测试](algorithms/relations/README.md)
+
+## W1 基线
+
 [下载已打包的 W1 交付材料](deliverables/W1_A_handoff.zip) · [交付包说明](deliverables/README.md)
 
 范围：官方 PP-OCRv6 small 基线、48/64 高度对比、评测、标注流程及给 B 的协议交接。现有 APK 不修改。

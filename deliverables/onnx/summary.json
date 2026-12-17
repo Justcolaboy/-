@@ -1,0 +1,227 @@
+{
+  "graph_io": {
+    "detector": {
+      "inputs": [
+        {
+          "name": "x",
+          "shape": [
+            "DynamicDimension.0",
+            3,
+            "DynamicDimension.1",
+            "DynamicDimension.2"
+          ],
+          "dtype": "tensor(float)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fetch_name_0",
+          "shape": [
+            "DynamicDimension.3",
+            1,
+            "DynamicDimension.4",
+            "DynamicDimension.5"
+          ],
+          "dtype": "tensor(float)"
+        }
+      ]
+    },
+    "recognizer": {
+      "inputs": [
+        {
+          "name": "x",
+          "shape": [
+            "DynamicDimension.0",
+            3,
+            48,
+            "DynamicDimension.1"
+          ],
+          "dtype": "tensor(float)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fetch_name_0",
+          "shape": [
+            "DynamicDimension.2",
+            "DynamicDimension.3",
+            18710
+          ],
+          "dtype": "tensor(float)"
+        }
+      ]
+    }
+  },
+  "models": {
+    "detector": {
+      "filename": "det.onnx",
+      "size_bytes": 9893093,
+      "sha256": "b338e02bf836b2ff90e2faae6ed2d966c3a57b98affcab3e1969de59457ff036"
+    },
+    "recognizer": {
+      "filename": "rec.onnx",
+      "size_bytes": 21148338,
+      "sha256": "3e3def686ac9a1676b59bc9749ad896263d8f68b53f352060774de359a2e23ed"
+    }
+  },
+  "recognition_height": 48,
+  "recognition_width": 320,
+  "ctc_class_count": 18710,
+  "raw_tensor_reference": "local native Paddle",
+  "cases": [
+    {
+      "id": "whiteboard-01",
+      "image_sha256": "0f6a3997bb7652926dfd3df55b315bf961007712090bdb8ce77f81205f202830",
+      "desktop_pipeline_ms": 1660.8190999832004,
+      "recorded_paddle_h48_output": {
+        "reference_blocks": 8,
+        "observed_blocks": 8,
+        "matched_blocks_iou_ge_0.5": 8,
+        "exact_polygons": 8,
+        "exact_texts": 8,
+        "minimum_matched_polygon_iou": 1.0,
+        "maximum_matched_confidence_difference": 1.1324882507324219e-06
+      },
+      "same_input_raw_tensor_comparison": {
+        "detector": {
+          "same_shape": true,
+          "max_absolute_difference": 0.0005004405975341797,
+          "mean_absolute_difference": 7.878862220422889e-07,
+          "allclose_rtol_0.001_atol_0.0001": true,
+          "pixels_crossing_db_threshold": 1
+        },
+        "recognizer_000": {
+          "same_shape": true,
+          "max_absolute_difference": 8.881092071533203e-06,
+          "mean_absolute_difference": 1.3992469682921893e-10,
+          "allclose_rtol_0.001_atol_0.0001": true,
+          "ctc_argmax_steps_different": 0
+        }
+      }
+    },
+    {
+      "id": "whiteboard-02",
+      "image_sha256": "1a6f575e0f443a19eb7648958212e871d754ce679862eae86dfd09d46c09bcb7",
+      "desktop_pipeline_ms": 865.9081000369042,
+      "recorded_paddle_h48_output": {
+        "reference_blocks": 5,
+        "observed_blocks": 5,
+        "matched_blocks_iou_ge_0.5": 5,
+        "exact_polygons": 5,
+        "exact_texts": 5,
+        "minimum_matched_polygon_iou": 1.0,
+        "maximum_matched_confidence_difference": 2.1457672119140625e-06
+      },
+      "same_input_raw_tensor_comparison": {
+        "detector": {
+          "same_shape": true,
+          "max_absolute_difference": 0.00040477514266967773,
+          "mean_absolute_difference": 1.0796283049785416e-06,
+          "allclose_rtol_0.001_atol_0.0001": false,
+          "pixels_crossing_db_threshold": 1
+        },
+        "recognizer_000": {
+          "same_shape": true,
+          "max_absolute_difference": 3.7550926208496094e-06,
+          "mean_absolute_difference": 2.2716063405314735e-11,
+          "allclose_rtol_0.001_atol_0.0001": true,
+          "ctc_argmax_steps_different": 0
+        }
+      }
+    },
+    {
+      "id": "whiteboard-03",
+      "image_sha256": "37680112d68ebc02ea2005922a7ea0bf171a049a85b7566624e4bdc27a4a8e6a",
+      "desktop_pipeline_ms": 1088.3703000145033,
+      "recorded_paddle_h48_output": {
+        "reference_blocks": 7,
+        "observed_blocks": 7,
+        "matched_blocks_iou_ge_0.5": 7,
+        "exact_polygons": 7,
+        "exact_texts": 7,
+        "minimum_matched_polygon_iou": 1.0,
+        "maximum_matched_confidence_difference": 2.562999725341797e-06
+      },
+      "same_input_raw_tensor_comparison": {
+        "detector": {
+          "same_shape": true,
+          "max_absolute_difference": 0.0004321932792663574,
+          "mean_absolute_difference": 9.490173624726594e-07,
+          "allclose_rtol_0.001_atol_0.0001": true,
+          "pixels_crossing_db_threshold": 0
+        },
+        "recognizer_000": {
+          "same_shape": true,
+          "max_absolute_difference": 2.384185791015625e-06,
+          "mean_absolute_difference": 2.600415542619583e-11,
+          "allclose_rtol_0.001_atol_0.0001": true,
+          "ctc_argmax_steps_different": 0
+        }
+      }
+    },
+    {
+      "id": "whiteboard-04",
+      "image_sha256": "0ed9f11bbac9eef262c568717d27577bb40971314b719372e55d3123902ab61b",
+      "desktop_pipeline_ms": 561.4217000547796,
+      "recorded_paddle_h48_output": {
+        "reference_blocks": 7,
+        "observed_blocks": 7,
+        "matched_blocks_iou_ge_0.5": 7,
+        "exact_polygons": 7,
+        "exact_texts": 7,
+        "minimum_matched_polygon_iou": 1.0,
+        "maximum_matched_confidence_difference": 1.3709068298339844e-06
+      },
+      "same_input_raw_tensor_comparison": {
+        "detector": {
+          "same_shape": true,
+          "max_absolute_difference": 0.0004018545150756836,
+          "mean_absolute_difference": 1.193038542623981e-06,
+          "allclose_rtol_0.001_atol_0.0001": true,
+          "pixels_crossing_db_threshold": 2
+        },
+        "recognizer_000": {
+          "same_shape": true,
+          "max_absolute_difference": 9.000301361083984e-06,
+          "mean_absolute_difference": 4.3801212656902067e-11,
+          "allclose_rtol_0.001_atol_0.0001": true,
+          "ctc_argmax_steps_different": 0
+        }
+      }
+    },
+    {
+      "id": "whiteboard-05",
+      "image_sha256": "ed30609e33e2e96f6a52cc6dfa59121f3db2a5e1834b8bb49648680bdff38eb1",
+      "desktop_pipeline_ms": 578.8040000479668,
+      "recorded_paddle_h48_output": {
+        "reference_blocks": 7,
+        "observed_blocks": 7,
+        "matched_blocks_iou_ge_0.5": 7,
+        "exact_polygons": 7,
+        "exact_texts": 7,
+        "minimum_matched_polygon_iou": 1.0,
+        "maximum_matched_confidence_difference": 1.3709068298339844e-06
+      },
+      "same_input_raw_tensor_comparison": {
+        "detector": {
+          "same_shape": true,
+          "max_absolute_difference": 0.0004375576972961426,
+          "mean_absolute_difference": 8.146737400238635e-07,
+          "allclose_rtol_0.001_atol_0.0001": true,
+          "pixels_crossing_db_threshold": 0
+        },
+        "recognizer_000": {
+          "same_shape": true,
+          "max_absolute_difference": 3.814697265625e-06,
+          "mean_absolute_difference": 5.36685973440143e-11,
+          "allclose_rtol_0.001_atol_0.0001": true,
+          "ctc_argmax_steps_different": 0
+        }
+      }
+    }
+  ],
+  "structured_error_cases": [
+    "NO_TEXT",
+    "INVALID_IMAGE"
+  ]
+}

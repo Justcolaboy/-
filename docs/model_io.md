@@ -1,5 +1,9 @@
 # 官方模型 I/O 与前后处理交接
 
+[PP-OCRv6 small ONNX 交付与验证](../deliverables/onnx/README.md)
+
+## W1 历史记录
+
 模型：PP-OCRv6_small_det、PP-OCRv6_small_rec，PaddleOCR 3.7.0 / PaddlePaddle 3.2.2 CPU，完整安装版本见 board-ocr/requirements-lock.txt。真实下载文件在 models/cache/official_models，各文件字节数与 SHA256 见 sources/model_hashes.json；上游模型卡标注 Apache-2.0，分发时保留其许可与说明。当前交付的是 Paddle 静态模型实验，尚未生成 ONNX 发布包，不可直接接 Android ORT。
 
 输入图片先用 PIL ImageOps.exif_transpose 应用 EXIF 方向，再转换 RGB → BGR ndarray。所有返回 polygon 都属于这个正向尺寸；基线没有整板变换。行 crop 通过四点单应变换至矩形，不额外对竖行旋转。顶点顺序采用官方 DB 四点框顺序，参考 implementation 在 boardocr/inference.py。

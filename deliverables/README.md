@@ -1,5 +1,9 @@
 # W1 A 交付包
 
+[PP-OCRv6 small ONNX 交付与验证](onnx/README.md)
+
+## W1 历史记录
+
 [下载 W1_A_handoff.zip](W1_A_handoff.zip)
 
 这个 W1 快照包含源码、当时的接口草案、标注规范、评测报告与 CSV、SDK 原始 JSON 和日志、20 张公开英文白板的输入及结果、五组回归快照、8 个失败样例。当前接口见仓库中的 [A/B 接口约定](../docs/interface.md) 和 [JSON Schema](../schema/result_v0.1.json)。

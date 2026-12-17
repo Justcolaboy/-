@@ -1,0 +1,82 @@
+[
+  {
+    "model": "PP-OCRv6_small_det",
+    "file": "inference.json",
+    "bytes": 229307,
+    "sha256": "89240f689a4a77aad75ef55a8df0a15c8e1d4980a327d17e58f24bbadde5aeab",
+    "archive_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_small_det_infer.tar",
+    "license": "Apache-2.0"
+  },
+  {
+    "model": "PP-OCRv6_small_det",
+    "file": "inference.pdiparams",
+    "bytes": 9817888,
+    "sha256": "5043d4ccc8d63402ccea8feefcee4db57077431a873e78d2191836a178a492da",
+    "archive_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_small_det_infer.tar",
+    "license": "Apache-2.0"
+  },
+  {
+    "model": "PP-OCRv6_small_det",
+    "file": "inference.yml",
+    "bytes": 885,
+    "sha256": "193f435274bf9f0b5f71a929bbfbcf148282df7e633b34e7c373e8f44741b516",
+    "archive_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_small_det_infer.tar",
+    "license": "Apache-2.0"
+  },
+  {
+    "model": "PP-OCRv6_small_rec",
+    "file": "inference.json",
+    "bytes": 208004,
+    "sha256": "f0bf53c853937a917affdd74467472167727f8ab0f0f7bded01c4a16c27e46e6",
+    "archive_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_small_rec_infer.tar",
+    "license": "Apache-2.0"
+  },
+  {
+    "model": "PP-OCRv6_small_rec",
+    "file": "inference.pdiparams",
+    "bytes": 21074618,
+    "sha256": "406e1e689c9a7fbb04178007a3fe10cf852afe7bf8bb3bc6dbb9d532b13bd907",
+    "archive_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_small_rec_infer.tar",
+    "license": "Apache-2.0"
+  },
+  {
+    "model": "PP-OCRv6_small_rec",
+    "file": "inference.yml",
+    "bytes": 150579,
+    "sha256": "ab078671bb49f06228eadccd34f1bb501e157f7a047095ffb943ba81512c77d1",
+    "archive_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_small_rec_infer.tar",
+    "license": "Apache-2.0"
+  },
+  {
+    "model": "PP-OCRv6_small_det_onnx",
+    "file": "inference.onnx",
+    "bytes": 9880512,
+    "sha256": "d73e0058b7a8086bbd57f3d10b8bcd4ff95363f67e06e2762b5e814fe9c9410e",
+    "archive_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_small_det_onnx_infer.tar",
+    "license": "Apache-2.0"
+  },
+  {
+    "model": "PP-OCRv6_small_det_onnx",
+    "file": "inference.yml",
+    "bytes": 885,
+    "sha256": "193f435274bf9f0b5f71a929bbfbcf148282df7e633b34e7c373e8f44741b516",
+    "archive_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_small_det_onnx_infer.tar",
+    "license": "Apache-2.0"
+  },
+  {
+    "model": "PP-OCRv6_small_rec_onnx",
+    "file": "inference.onnx",
+    "bytes": 21159378,
+    "sha256": "5435fd747c9e0efe15a96d0b378d5bd157e9492ed8fd80edf08f30d02fa24634",
+    "archive_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_small_rec_onnx_infer.tar",
+    "license": "Apache-2.0"
+  },
+  {
+    "model": "PP-OCRv6_small_rec_onnx",
+    "file": "inference.yml",
+    "bytes": 150579,
+    "sha256": "ab078671bb49f06228eadccd34f1bb501e157f7a047095ffb943ba81512c77d1",
+    "archive_url": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv6_small_rec_onnx_infer.tar",
+    "license": "Apache-2.0"
+  }
+]
