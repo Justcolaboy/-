@@ -1,0 +1,8 @@
+The unmodified image input.webp is by Daniel Rosehill, from the Whiteboards dataset.
+Source: https://huggingface.co/datasets/danielrosehill/Whiteboards
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+The image and result.json are the whiteboard-01 fixed-height (48) OCR
+regression pair from A's W1 handoff:
+https://github.com/Justcolaboy/-/blob/e6650a735a38dc261ad650d30a26f50d02dddb2f/deliverables/W1_A_handoff.zip

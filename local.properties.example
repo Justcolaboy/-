@@ -1,0 +1,5 @@
+# Windows: 盘符冒号要转义，避免 lint PropertyEscape
+sdk.dir=D\:/Android/Sdk
+
+# macOS / Linux 示例：
+# sdk.dir=/Users/yourname/Library/Android/sdk

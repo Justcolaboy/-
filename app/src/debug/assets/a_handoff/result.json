@@ -1,0 +1,222 @@
+{
+  "schema_version": "0.1",
+  "status": "ok",
+  "image": {
+    "id": "whiteboard-01",
+    "path": "input.webp",
+    "width": 4096,
+    "height": 3072,
+    "orientation": "upright"
+  },
+  "blocks": [
+    {
+      "id": "line-001",
+      "type": "text",
+      "polygon": [
+        [
+          359.0,
+          301.0
+        ],
+        [
+          3333.0,
+          319.0
+        ],
+        [
+          3331.0,
+          528.0
+        ],
+        [
+          358.0,
+          510.0
+        ]
+      ],
+      "text": "WHITEBOARD RW SANPLE TET",
+      "confidence": 0.8425130844116211,
+      "review_state": "pending",
+      "order": 0
+    },
+    {
+      "id": "line-002",
+      "type": "text",
+      "polygon": [
+        [
+          405.0,
+          607.0
+        ],
+        [
+          2397.0,
+          598.0
+        ],
+        [
+          2398.0,
+          811.0
+        ],
+        [
+          406.0,
+          821.0
+        ]
+      ],
+      "text": "/have nedisouned whitbodg!",
+      "confidence": 0.8156824707984924,
+      "review_state": "pending",
+      "order": 1
+    },
+    {
+      "id": "line-003",
+      "type": "text",
+      "polygon": [
+        [
+          1766.0,
+          803.0
+        ],
+        [
+          2057.0,
+          803.0
+        ],
+        [
+          2057.0,
+          916.0
+        ],
+        [
+          1766.0,
+          916.0
+        ]
+      ],
+      "text": "BUT!",
+      "confidence": 0.9972344636917114,
+      "review_state": "accepted",
+      "order": 2
+    },
+    {
+      "id": "line-004",
+      "type": "text",
+      "polygon": [
+        [
+          489.0,
+          948.0
+        ],
+        [
+          2826.0,
+          880.0
+        ],
+        [
+          2830.0,
+          1046.0
+        ],
+        [
+          494.0,
+          1114.0
+        ]
+      ],
+      "text": "H' o    hit",
+      "confidence": 0.35112249851226807,
+      "review_state": "pending",
+      "order": 3
+    },
+    {
+      "id": "line-005",
+      "type": "text",
+      "polygon": [
+        [
+          1809.0,
+          1082.0
+        ],
+        [
+          2074.0,
+          1082.0
+        ],
+        [
+          2074.0,
+          1196.0
+        ],
+        [
+          1809.0,
+          1196.0
+        ]
+      ],
+      "text": "AND",
+      "confidence": 0.9494431614875793,
+      "review_state": "accepted",
+      "order": 4
+    },
+    {
+      "id": "line-006",
+      "type": "text",
+      "polygon": [
+        [
+          625.0,
+          1224.0
+        ],
+        [
+          2879.0,
+          1128.0
+        ],
+        [
+          2886.0,
+          1311.0
+        ],
+        [
+          632.0,
+          1407.0
+        ]
+      ],
+      "text": "Ihave bar wby h ny",
+      "confidence": 0.6335213780403137,
+      "review_state": "pending",
+      "order": 5
+    },
+    {
+      "id": "line-007",
+      "type": "text",
+      "polygon": [
+        [
+          1795.0,
+          1333.0
+        ],
+        [
+          1965.0,
+          1320.0
+        ],
+        [
+          1973.0,
+          1429.0
+        ],
+        [
+          1802.0,
+          1442.0
+        ]
+      ],
+      "text": "So",
+      "confidence": 0.9823474884033203,
+      "review_state": "accepted",
+      "order": 6
+    },
+    {
+      "id": "line-008",
+      "type": "text",
+      "polygon": [
+        [
+          623.0,
+          1500.0
+        ],
+        [
+          2561.0,
+          1380.0
+        ],
+        [
+          2572.0,
+          1568.0
+        ],
+        [
+          634.0,
+          1688.0
+        ]
+      ],
+      "text": "My wniting is hoad to decipher",
+      "confidence": 0.9010884761810303,
+      "review_state": "accepted",
+      "order": 7
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,3 @@
+# OCR desktop replay
+Run replay.py with R:/ocr-stage1/runtime/Scripts/python.exe. Inputs are the frozen results/*.json at 960 and their recorded images. Output polygons remain in each input JSON's shape coordinates, and source_rows are zero-based indexes in the original rows. Existing 40-page inputs and labels are read-only.
+Desktop starts from stored detection boxes, not Android's live detector; it mirrors recognition, long-line cuts, merge guards and slot order with Python/OpenCV. Differences include image decode and resize, integer rounding, and CTC token-count approximation by codepoints. The wide baseline remains untouched; compare against its wide field. prime_probe.py is a standalone exploratory probe, not production OCR. No text-based symbol completion is used.

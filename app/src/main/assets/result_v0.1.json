@@ -1,0 +1,325 @@
+{
+  "schema_version": "0.1",
+  "note_id": "sample_note",
+  "revision_id": "sample_r1",
+  "image": {
+    "path": "sample_board.png",
+    "width": 1600,
+    "height": 1200,
+    "orientation": 1
+  },
+  "board_quad": [
+    [
+      40,
+      30
+    ],
+    [
+      1560,
+      30
+    ],
+    [
+      1560,
+      1170
+    ],
+    [
+      40,
+      1170
+    ]
+  ],
+  "quality": {
+    "blur": 0.05,
+    "glare": 0.08,
+    "occlusion": 0.0
+  },
+  "blocks": [
+    {
+      "id": "b1",
+      "type": "title",
+      "order": 1,
+      "polygon": [
+        [
+          100,
+          82
+        ],
+        [
+          504,
+          82
+        ],
+        [
+          504,
+          162
+        ],
+        [
+          100,
+          162
+        ]
+      ],
+      "bbox": [
+        100,
+        82,
+        404,
+        80
+      ],
+      "status": "auto",
+      "confidence": 0.97,
+      "text": "牛顿第二定律",
+      "crop": null,
+      "lines": [],
+      "relations": []
+    },
+    {
+      "id": "b2",
+      "type": "formula",
+      "order": 2,
+      "polygon": [
+        [
+          110,
+          255
+        ],
+        [
+          382,
+          255
+        ],
+        [
+          382,
+          333
+        ],
+        [
+          110,
+          333
+        ]
+      ],
+      "bbox": [
+        110,
+        255,
+        272,
+        78
+      ],
+      "status": "auto",
+      "confidence": 0.95,
+      "text": "F = ma",
+      "crop": null,
+      "lines": [],
+      "relations": [
+        {
+          "to": "b3",
+          "type": "arrow",
+          "confidence": 0.84
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "type": "text",
+      "order": 3,
+      "polygon": [
+        [
+          102,
+          414
+        ],
+        [
+          814,
+          414
+        ],
+        [
+          814,
+          589
+        ],
+        [
+          102,
+          589
+        ]
+      ],
+      "bbox": [
+        102,
+        414,
+        712,
+        175
+      ],
+      "status": "needs_review",
+      "confidence": 0.78,
+      "text": "合外力与加速度成正比\n加速度方向与合外力方向相同",
+      "crop": null,
+      "lines": [
+        {
+          "id": "l1",
+          "polygon": [
+            [
+              110,
+              422
+            ],
+            [
+              650,
+              422
+            ],
+            [
+              650,
+              491
+            ],
+            [
+              110,
+              491
+            ]
+          ],
+          "machine_text": "合外力与加速度成正比",
+          "human_text": null,
+          "confidence": 0.91,
+          "alternatives": [],
+          "status": "auto",
+          "edits": []
+        },
+        {
+          "id": "l2",
+          "polygon": [
+            [
+              110,
+              512
+            ],
+            [
+              806,
+              512
+            ],
+            [
+              806,
+              581
+            ],
+            [
+              110,
+              581
+            ]
+          ],
+          "machine_text": "加速度方向与合外力方向相同",
+          "human_text": null,
+          "confidence": 0.67,
+          "alternatives": [
+            {
+              "text": "加速度方向与合外力方向相问",
+              "score": 0.08
+            }
+          ],
+          "status": "needs_review",
+          "edits": []
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "b4",
+      "type": "note",
+      "order": 4,
+      "polygon": [
+        [
+          990,
+          142
+        ],
+        [
+          1388,
+          142
+        ],
+        [
+          1388,
+          213
+        ],
+        [
+          990,
+          213
+        ]
+      ],
+      "bbox": [
+        990,
+        142,
+        398,
+        71
+      ],
+      "status": "auto",
+      "confidence": 0.9,
+      "text": "应用：斜面滑块",
+      "crop": null,
+      "lines": [],
+      "relations": []
+    },
+    {
+      "id": "b5",
+      "type": "formula",
+      "order": 5,
+      "polygon": [
+        [
+          990,
+          249
+        ],
+        [
+          1362,
+          249
+        ],
+        [
+          1362,
+          323
+        ],
+        [
+          990,
+          323
+        ]
+      ],
+      "bbox": [
+        990,
+        249,
+        372,
+        74
+      ],
+      "status": "auto",
+      "confidence": 0.84,
+      "text": "a = g sinθ",
+      "crop": null,
+      "lines": [],
+      "relations": []
+    },
+    {
+      "id": "b6",
+      "type": "diagram",
+      "order": 6,
+      "polygon": [
+        [
+          980,
+          360
+        ],
+        [
+          1500,
+          360
+        ],
+        [
+          1500,
+          760
+        ],
+        [
+          980,
+          760
+        ]
+      ],
+      "bbox": [
+        980,
+        360,
+        520,
+        400
+      ],
+      "status": "auto",
+      "confidence": 0.8,
+      "text": "斜面受力图",
+      "crop": null,
+      "lines": [],
+      "relations": []
+    }
+  ],
+  "reading_order": [
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6"
+  ],
+  "review": {
+    "total": 6,
+    "needs_review": 1,
+    "confirmed": 0
+  }
+}

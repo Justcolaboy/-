@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="note-shares" path="note-shares/" />
+    <files-path name="lesson-materials" path="materials/" />
+    <cache-path
+        name="captures"
+        path="captures/" />
+</paths>

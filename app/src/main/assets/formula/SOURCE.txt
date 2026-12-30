@@ -1,0 +1,2 @@
+KaTeX 0.16.38, MIT, https://www.npmjs.com/package/katex/v/0.16.38
+Upstream JS and WOFF2 fonts are unchanged. CSS omits the unused WOFF and TTF fallbacks.
